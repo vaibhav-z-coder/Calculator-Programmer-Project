@@ -1,7 +1,7 @@
 let display=document.querySelector(".resContainer")
 
 function appendValue(text){
-    if(display.innerHTML=='0' || display.innerHTML==="Error" || display.innerHTML==="Infinity"){
+    if(display.innerHTML=='0' || display.innerHTML==="Error" || display.innerHTML==="Infinity"|| display.innerHTML==="NaN"){
         display.innerHTML=text
         return;
     }
