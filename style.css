@@ -56,7 +56,7 @@
             scale: 0.9;
             background-color: blanchedalmond;
             color: brown;
-            transition: all linear 10ms;
+            transition: all linear 1ms;
         }
 
         .clearButton{
