@@ -51,12 +51,7 @@
 
             border-radius: 19px;
         }
-        .buttonConatiner:hover{
-            scale: 0.9;
-            transition: all linear 300ms;
-            background-color: rgb(251, 251, 251);
-            color: black;
-        }
+        
          .buttonConatiner:active{
             scale: 0.9;
             background-color: blanchedalmond;
